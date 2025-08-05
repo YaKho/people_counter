@@ -1,0 +1,11 @@
+*.pro.user
+
+*.o
+
+*.exe
+
+venv*
+
+__pycache__/
+
+video/
